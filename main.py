@@ -31,7 +31,14 @@ def main() -> int:
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(text + "\n")
-    print(f"wrote {path} ({len(text)} chars)")
+    # Read back what was written: a partial write or a stray newline
+    # must fail loudly instead of shipping a broken entry.
+    with open(path, encoding="utf-8", newline="") as f:
+        written = f.read()
+    if written != text + "\n":
+        print(f"{path} does not hold exactly the entry line", file=sys.stderr)
+        return 1
+    print(f"wrote {path} ({len(text)} chars, read back OK)")
     return 0
 
 
