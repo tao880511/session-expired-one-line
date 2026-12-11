@@ -6,7 +6,7 @@
 
 A program that writes one line to `/output/entry.txt` — the "your session has expired, please log in again" notice, rewritten to be as funny and as painful as possible:
 
-> Please log in again: your session expired three keystrokes before you finished, and while we watched you type every word of it, we remember none of it.
+> Please log in again: your session expired, your draft is gone, but don't worry — we saved your cookie preferences forever.
 
 ## Run it
 

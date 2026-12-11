@@ -13,9 +13,8 @@ import os
 import sys
 
 LINE = (
-    "Please log in again: your session expired three keystrokes before "
-    "you finished, and while we watched you type every word of it, "
-    "we remember none of it."
+    "Please log in again: your session expired, your draft is gone, "
+    "but don't worry — we saved your cookie preferences forever."
 )
 
 
